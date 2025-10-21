@@ -1,0 +1,44 @@
+{
+  "name": "playwrighttypescript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier . --write",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "codegen": "playwright codegen",
+    "a11y": "playwright test tests/a11y --project=chromium"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Infiniti360/PlaywrightTypeScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Infiniti360/PlaywrightTypeScript/issues"
+  },
+  "homepage": "https://github.com/Infiniti360/PlaywrightTypeScript#readme",
+  "description": "",
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.56.1",
+    "@typescript-eslint/eslint-plugin": "^8.46.1",
+    "@typescript-eslint/parser": "^8.46.1",
+    "eslint": "^9.38.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-playwright": "^2.2.2",
+    "eslint-plugin-unused-imports": "^4.3.0",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.1"
+  }
+}

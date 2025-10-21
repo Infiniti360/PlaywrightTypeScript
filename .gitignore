@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+.playwright-cache/
+playwright-report/
+blob-report/
+html-report/
+allure-results/
+allure-report/
+coverage/
+*.log
+*.tsbuildinfo
+.idea/
+.vscode/
+.env
